@@ -1,0 +1,18 @@
+{
+  "pages": 23,
+  "phrasingSuggestionsApplied": 23,
+  "websiteAndPDFPublished": true,
+  "commit": "d38df8c1976d0271204870269cb58be2648ef1e5",
+  "passwordRequiredForHTML": true,
+  "passwordRequiredForPDF": false,
+  "publicHttpChecks": [
+    {
+      "url": "https://profwangqi.github.io/courses/international-finance-demo/",
+      "status": 200
+    },
+    {
+      "url": "https://profwangqi.github.io/courses/international-finance-demo/lesson-plan.pdf",
+      "status": 200
+    }
+  ]
+}

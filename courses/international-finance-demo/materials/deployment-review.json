@@ -1,0 +1,26 @@
+{
+  "repository": "profwangqi/profwangqi.github.io",
+  "commit": "806d09b2aa6a8ee57ddf752d5168ce348585dcb7",
+  "build_status": "built",
+  "publicChecks": [
+    {
+      "url": "https://profwangqi.github.io/courses/international-finance-demo/",
+      "status": 200,
+      "bytes": "4284542"
+    },
+    {
+      "url": "https://profwangqi.github.io/courses/international-finance-demo/",
+      "status": 200,
+      "bytes": "4310671"
+    }
+  ],
+  "publishedHTMLMatchesLocal": true,
+  "interactivePasswordRequired": true,
+  "interactivePassword": null,
+  "pdfPasswordRequired": false,
+  "pdfPages": 23,
+  "fourTextEditsVerified": true,
+  "publishedPDFMatchesLocal": true,
+  "thirtyLanguageEditsVerified": true,
+  "latestPaginationAndWordingEdits": true
+}
