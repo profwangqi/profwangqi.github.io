@@ -11,14 +11,6 @@
 <link rel="stylesheet" href="style.css" data-page-node-id="Tv3urFG8g2rkOnEa5W5BFF">
 
 <style id="cover-style">
-@font-face {
-  font-family: "Explora";
-  src: url("assets/cover-signature.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
 /* 首页封面 */
 #cover {
   --frame: clamp(12px, 2.8vw, 38px);
@@ -112,10 +104,14 @@ html.cover-on, html.cover-on body { overflow: hidden; }
   letter-spacing: .04em;
 }
 #cover .cover-name {
-  color: #302a23;
-  font: 400 clamp(35px, 3.3vw, 47px)/1 "Explora", "Snell Roundhand", "Segoe Script", cursive;
-  white-space: nowrap;
-  -webkit-text-stroke: .15px currentColor;
+  display: block;
+  flex: 0 0 auto;
+  width: clamp(120px, 12vw, 158px);
+}
+#cover .cover-name img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 #cover .cover-content {
@@ -308,7 +304,7 @@ html.cover-on, html.cover-on body { overflow: hidden; }
     <span class="cover-seal">
       <span class="cover-seal-column">王奇</span><span class="cover-seal-column">印信</span>
     </span>
-    <span class="cover-name" lang="en">Qi Wang</span>
+    <span class="cover-name" lang="en"><img src="assets/qi-wang-gold-signature.png" alt="Qi Wang" width="2172" height="724"></span>
   </div>
   <div class="cover-content">
     <blockquote class="cover-quote" aria-hidden="true">
