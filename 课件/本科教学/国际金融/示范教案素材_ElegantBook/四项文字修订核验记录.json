@@ -10,7 +10,7 @@
     6
   ],
   "pdfPasswordRequired": false,
-  "interactivePassword": "scu1896",
+  "interactivePassword": null,
   "webChecks": {
     "exactTextChanges": 4,
     "passwordLogin": true,

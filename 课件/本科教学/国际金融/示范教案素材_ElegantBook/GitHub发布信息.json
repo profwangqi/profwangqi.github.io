@@ -6,7 +6,7 @@
   "password_required": true,
   "local_pdf_sha256": "41dc9af1b8a98f29768d78341c04801b79dc87b8a581eb54ea0281d14d06fe29",
   "html_sha256": "4a23fa79165ddeefc8c90fe2982a1011c717e6a248af923ea911bcedd8287cf9",
-  "interactive_password": "scu1896",
+  "interactive_password": null,
   "pdf_password_required": false,
   "commit": "806d09b2aa6a8ee57ddf752d5168ce348585dcb7",
   "build_status": "built",

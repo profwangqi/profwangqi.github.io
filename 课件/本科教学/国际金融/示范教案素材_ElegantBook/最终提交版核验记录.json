@@ -2,7 +2,7 @@
   "pages": 23,
   "pdfPasswordRequired": false,
   "interactivePasswordRequired": true,
-  "interactiveUnifiedPassword": "scu1896",
+  "interactiveUnifiedPassword": null,
   "removedSubmissionPrompts": true,
   "emptyAdministrativeFormsRemoved": true,
   "teacherProfile": true,
