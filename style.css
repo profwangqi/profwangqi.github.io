@@ -47,8 +47,8 @@ body {
 }
 .brand .brand-signature {
   display: block; width: 144px; height: auto; flex: 0 0 auto;
-  /* 暖金色字迹随底色混合，在白底上呈墨蓝，在深色底上呈暖金。 */
-  filter: brightness(1.3) saturate(.55);
+  /* 反相后的暖金字迹随底色混合，在白底上呈墨蓝，在深色底上呈暖金。 */
+  filter: invert(1);
   mix-blend-mode: difference;
 }
 .nav-links { display: flex; gap: 32px; align-items: center; }
